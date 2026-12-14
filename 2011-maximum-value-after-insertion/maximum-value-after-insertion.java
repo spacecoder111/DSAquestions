@@ -10,7 +10,6 @@ class Solution {
                 if(u>x) break;
                 i++;
             }
-              System.out.println(n.substring(0,i));
             sb.append(n.substring(0,i)).append(x).append(n.substring(i,y));
         }else{
             int i=0;
@@ -19,7 +18,6 @@ class Solution {
                 if(u<x) break;
                 i++;
             }
-            System.out.println(n.substring(0,i));
             sb.append(n.substring(0,i)).append(x).append(n.substring(i,y));
         }
         return sb.toString();
